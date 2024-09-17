@@ -1,6 +1,6 @@
 Welcome to the Clinical Dashboards 2024 Semester 2 wiki!
 
-Feeling lost and confused? Don't worry! We'll make sure you understand much more by the time you finish reading this wiki.
+Feeling lost and confused? Don't worry! We'll make sure you understand much more by the time you finish reading this wiki :)
 
 Here's a step by step rundown on the things you should do at the beginning of your internship:
 
