@@ -7,3 +7,5 @@ Here's a step by step rundown on the things you should do at the beginning of yo
 1. Watch our presentation! (insert link here) Here, you'll see a 10 minute summary of what we did in our intake.
 
 2. Click here to get a more detailed rundown of what we did!
+
+[Link to Simulacrum V2 User Guide](https://simulacrum.healthdatainsight.org.uk/wp-content/uploads/2023/04/Simulacrum-v2-User-Guide.pdf)
