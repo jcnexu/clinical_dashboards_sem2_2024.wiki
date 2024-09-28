@@ -15,3 +15,4 @@ Here's a step by step rundown on the things you should do at the beginning of yo
 Some things to get started on:
 
 1. Look at our technical diary! We noted down everything we did / problems we encountered
+2. Our final presentation slides are a good summary of everything we did. Just keep in mind this is for BACKGROUND KNOWLEDGE and what you may be doing could be very different from what we completed. 
