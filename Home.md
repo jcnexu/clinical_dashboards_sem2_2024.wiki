@@ -6,6 +6,7 @@ Here's a step by step rundown on the things you should do at the beginning of yo
 
 1. **Watch our presentation!** (insert link here) We cannot emphasize this enough. Here, you'll see a high-level overview and basic summary of what we did in our project. Please watch it, since this is the best way to quickly get a grasp of our project and give yourself an understanding of what we did.
 * **Note:** this is for BACKGROUND KNOWLEDGE. What you may be doing could be VERY different from what we did.
+* Here's the link to our [slides](https://wehieduau.sharepoint.com/:p:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7BCD1ECD62-AE77-4FFC-A58C-9A33C2BE0DA5%7D&file=2024%20Sem%202%20Clinical%20Dashboards%20Final%20Presentation.pptx&action=edit&mobileredirect=true)
 2. Check out our our [technical diary](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7BA6B75A80-F85C-475A-A601-0C565481EA89%7D&file=Technical%20Diary.docx&action=default&mobileredirect=true)! We noted down everything we did / problems we encountered and how we solved them. Consult the index to find the relevant parts to what you want to know. 
 
 Useful links:
