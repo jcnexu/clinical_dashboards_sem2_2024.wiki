@@ -10,6 +10,5 @@ Here's a step by step rundown on the things you should do at the beginning of yo
 
 Useful links:
 1. What is Simulacrum? You'll get this answer from our presentation, but here is the link to the [website](https://simulacrum.healthdatainsight.org.uk/simulacrum-data/).
-2. Here is a detailed guide on what the Simulacrum dataset entails, specifically for Version 2 (which is what we ended up using).
-[Link to Simulacrum V2 User Guide](https://simulacrum.healthdatainsight.org.uk/wp-content/uploads/2023/04/Simulacrum-v2-User-Guide.pdf)
-3. We used this link to identify the different kinds of tumours. [Link to Site Location](https://icd.who.int/browse10/2015/en) 
+2. Here is a [detailed guide](https://simulacrum.healthdatainsight.org.uk/wp-content/uploads/2023/04/Simulacrum-v2-User-Guide.pdf) on what the Simulacrum dataset entails, specifically for Version 2 (which is what we ended up using).
+3. We used [this link](https://icd.who.int/browse10/2015/en) to identify the different kinds of tumours.
