@@ -12,3 +12,4 @@ Useful links:
 1. What is Simulacrum? You'll get this answer from our presentation, but here is the link to the [website](https://simulacrum.healthdatainsight.org.uk/simulacrum-data/).
 2. Here is a [detailed guide](https://simulacrum.healthdatainsight.org.uk/wp-content/uploads/2023/04/Simulacrum-v2-User-Guide.pdf) on what the Simulacrum dataset entails, specifically for Version 2 (which is what we ended up using).
 3. We used [this link](https://icd.who.int/browse10/2015/en) to identify the different kinds of tumours.
+4. Working on AAF? Here are some [suggestions](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Clinical%20Dashboards/-%202024%20Semester%202/Technical%20Diary.docx?d=wa6b75a80f85c475aa6010c565481ea89&csf=1&web=1&e=qRZi1v&nav=eyJoIjoiMjAzMjM4OTQ1NyJ9) for what to do going forward
